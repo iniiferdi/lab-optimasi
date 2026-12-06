@@ -1,0 +1,756 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Laptop"
+    },
+    {
+      "id": 2,
+      "name": "Audio"
+    },
+    {
+      "id": 3,
+      "name": "Aksesori"
+    },
+    {
+      "id": 4,
+      "name": "Jaringan"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Laptop Ultrabook 14",
+      "categoryId": 1,
+      "price": 12499000,
+      "image": "product-01",
+      "description": "Laptop Ultrabook 14 dengan kualitas terbaik untuk kebutuhan kuliah dan kerja harian."
+    },
+    {
+      "id": 2,
+      "name": "Laptop Gaming 15",
+      "categoryId": 1,
+      "price": 17999000,
+      "image": "product-02",
+      "description": "Laptop Gaming 15 dengan kualitas terbaik untuk kebutuhan kuliah dan kerja harian."
+    },
+    {
+      "id": 3,
+      "name": "Laptop Kreator 16",
+      "categoryId": 1,
+      "price": 21499000,
+      "image": "product-03",
+      "description": "Laptop Kreator 16 dengan kualitas terbaik untuk kebutuhan kuliah dan kerja harian."
+    },
+    {
+      "id": 4,
+      "name": "Laptop Pelajar 13",
+      "categoryId": 1,
+      "price": 6999000,
+      "image": "product-04",
+      "description": "Laptop Pelajar 13 dengan kualitas terbaik untuk kebutuhan kuliah dan kerja harian."
+    },
+    {
+      "id": 5,
+      "name": "Headphone Nirkabel",
+      "categoryId": 2,
+      "price": 1299000,
+      "image": "product-05",
+      "description": "Headphone Nirkabel dengan kualitas terbaik untuk kebutuhan kuliah dan kerja harian."
+    },
+    {
+      "id": 6,
+      "name": "Earbuds ANC",
+      "categoryId": 2,
+      "price": 899000,
+      "image": "product-06",
+      "description": "Earbuds ANC dengan kualitas terbaik untuk kebutuhan kuliah dan kerja harian."
+    },
+    {
+      "id": 7,
+      "name": "Speaker Portabel",
+      "categoryId": 2,
+      "price": 749000,
+      "image": "product-07",
+      "description": "Speaker Portabel dengan kualitas terbaik untuk kebutuhan kuliah dan kerja harian."
+    },
+    {
+      "id": 8,
+      "name": "Mikrofon USB Studio",
+      "categoryId": 2,
+      "price": 1099000,
+      "image": "product-08",
+      "description": "Mikrofon USB Studio dengan kualitas terbaik untuk kebutuhan kuliah dan kerja harian."
+    },
+    {
+      "id": 9,
+      "name": "Mouse Ergonomis",
+      "categoryId": 3,
+      "price": 349000,
+      "image": "product-09",
+      "description": "Mouse Ergonomis dengan kualitas terbaik untuk kebutuhan kuliah dan kerja harian."
+    },
+    {
+      "id": 10,
+      "name": "Keyboard Mekanik",
+      "categoryId": 3,
+      "price": 899000,
+      "image": "product-10",
+      "description": "Keyboard Mekanik dengan kualitas terbaik untuk kebutuhan kuliah dan kerja harian."
+    },
+    {
+      "id": 11,
+      "name": "Hub USB-C 8in1",
+      "categoryId": 3,
+      "price": 459000,
+      "image": "product-11",
+      "description": "Hub USB-C 8in1 dengan kualitas terbaik untuk kebutuhan kuliah dan kerja harian."
+    },
+    {
+      "id": 12,
+      "name": "Webcam Full HD",
+      "categoryId": 3,
+      "price": 599000,
+      "image": "product-12",
+      "description": "Webcam Full HD dengan kualitas terbaik untuk kebutuhan kuliah dan kerja harian."
+    },
+    {
+      "id": 13,
+      "name": "Router Wi-Fi 6",
+      "categoryId": 4,
+      "price": 1199000,
+      "image": "product-13",
+      "description": "Router Wi-Fi 6 dengan kualitas terbaik untuk kebutuhan kuliah dan kerja harian."
+    },
+    {
+      "id": 14,
+      "name": "Access Point Mesh",
+      "categoryId": 4,
+      "price": 1599000,
+      "image": "product-14",
+      "description": "Access Point Mesh dengan kualitas terbaik untuk kebutuhan kuliah dan kerja harian."
+    },
+    {
+      "id": 15,
+      "name": "Switch 8 Port Gigabit",
+      "categoryId": 4,
+      "price": 399000,
+      "image": "product-15",
+      "description": "Switch 8 Port Gigabit dengan kualitas terbaik untuk kebutuhan kuliah dan kerja harian."
+    },
+    {
+      "id": 16,
+      "name": "Adapter LAN USB-C",
+      "categoryId": 4,
+      "price": 189000,
+      "image": "product-16",
+      "description": "Adapter LAN USB-C dengan kualitas terbaik untuk kebutuhan kuliah dan kerja harian."
+    }
+  ],
+  "reviews": [
+    {
+      "productId": 1,
+      "rating": 4
+    },
+    {
+      "productId": 1,
+      "rating": 5
+    },
+    {
+      "productId": 1,
+      "rating": 5
+    },
+    {
+      "productId": 1,
+      "rating": 3
+    },
+    {
+      "productId": 1,
+      "rating": 3
+    },
+    {
+      "productId": 1,
+      "rating": 5
+    },
+    {
+      "productId": 1,
+      "rating": 3
+    },
+    {
+      "productId": 1,
+      "rating": 4
+    },
+    {
+      "productId": 1,
+      "rating": 5
+    },
+    {
+      "productId": 1,
+      "rating": 3
+    },
+    {
+      "productId": 1,
+      "rating": 5
+    },
+    {
+      "productId": 2,
+      "rating": 3
+    },
+    {
+      "productId": 2,
+      "rating": 3
+    },
+    {
+      "productId": 2,
+      "rating": 5
+    },
+    {
+      "productId": 2,
+      "rating": 5
+    },
+    {
+      "productId": 2,
+      "rating": 3
+    },
+    {
+      "productId": 2,
+      "rating": 4
+    },
+    {
+      "productId": 2,
+      "rating": 3
+    },
+    {
+      "productId": 2,
+      "rating": 5
+    },
+    {
+      "productId": 2,
+      "rating": 5
+    },
+    {
+      "productId": 3,
+      "rating": 5
+    },
+    {
+      "productId": 3,
+      "rating": 3
+    },
+    {
+      "productId": 3,
+      "rating": 4
+    },
+    {
+      "productId": 3,
+      "rating": 5
+    },
+    {
+      "productId": 3,
+      "rating": 5
+    },
+    {
+      "productId": 3,
+      "rating": 5
+    },
+    {
+      "productId": 4,
+      "rating": 5
+    },
+    {
+      "productId": 4,
+      "rating": 5
+    },
+    {
+      "productId": 4,
+      "rating": 5
+    },
+    {
+      "productId": 4,
+      "rating": 3
+    },
+    {
+      "productId": 4,
+      "rating": 4
+    },
+    {
+      "productId": 4,
+      "rating": 3
+    },
+    {
+      "productId": 5,
+      "rating": 4
+    },
+    {
+      "productId": 5,
+      "rating": 4
+    },
+    {
+      "productId": 5,
+      "rating": 5
+    },
+    {
+      "productId": 5,
+      "rating": 4
+    },
+    {
+      "productId": 5,
+      "rating": 5
+    },
+    {
+      "productId": 5,
+      "rating": 3
+    },
+    {
+      "productId": 5,
+      "rating": 5
+    },
+    {
+      "productId": 5,
+      "rating": 4
+    },
+    {
+      "productId": 5,
+      "rating": 5
+    },
+    {
+      "productId": 5,
+      "rating": 5
+    },
+    {
+      "productId": 5,
+      "rating": 4
+    },
+    {
+      "productId": 5,
+      "rating": 3
+    },
+    {
+      "productId": 5,
+      "rating": 5
+    },
+    {
+      "productId": 5,
+      "rating": 5
+    },
+    {
+      "productId": 6,
+      "rating": 4
+    },
+    {
+      "productId": 6,
+      "rating": 3
+    },
+    {
+      "productId": 6,
+      "rating": 5
+    },
+    {
+      "productId": 6,
+      "rating": 5
+    },
+    {
+      "productId": 6,
+      "rating": 3
+    },
+    {
+      "productId": 6,
+      "rating": 5
+    },
+    {
+      "productId": 6,
+      "rating": 3
+    },
+    {
+      "productId": 6,
+      "rating": 5
+    },
+    {
+      "productId": 6,
+      "rating": 4
+    },
+    {
+      "productId": 7,
+      "rating": 5
+    },
+    {
+      "productId": 7,
+      "rating": 5
+    },
+    {
+      "productId": 7,
+      "rating": 5
+    },
+    {
+      "productId": 7,
+      "rating": 4
+    },
+    {
+      "productId": 7,
+      "rating": 5
+    },
+    {
+      "productId": 7,
+      "rating": 5
+    },
+    {
+      "productId": 7,
+      "rating": 5
+    },
+    {
+      "productId": 7,
+      "rating": 4
+    },
+    {
+      "productId": 7,
+      "rating": 4
+    },
+    {
+      "productId": 7,
+      "rating": 4
+    },
+    {
+      "productId": 7,
+      "rating": 4
+    },
+    {
+      "productId": 7,
+      "rating": 5
+    },
+    {
+      "productId": 7,
+      "rating": 4
+    },
+    {
+      "productId": 8,
+      "rating": 5
+    },
+    {
+      "productId": 8,
+      "rating": 4
+    },
+    {
+      "productId": 8,
+      "rating": 5
+    },
+    {
+      "productId": 8,
+      "rating": 5
+    },
+    {
+      "productId": 8,
+      "rating": 4
+    },
+    {
+      "productId": 8,
+      "rating": 5
+    },
+    {
+      "productId": 8,
+      "rating": 5
+    },
+    {
+      "productId": 9,
+      "rating": 5
+    },
+    {
+      "productId": 9,
+      "rating": 3
+    },
+    {
+      "productId": 9,
+      "rating": 3
+    },
+    {
+      "productId": 9,
+      "rating": 5
+    },
+    {
+      "productId": 9,
+      "rating": 5
+    },
+    {
+      "productId": 9,
+      "rating": 4
+    },
+    {
+      "productId": 9,
+      "rating": 4
+    },
+    {
+      "productId": 9,
+      "rating": 4
+    },
+    {
+      "productId": 9,
+      "rating": 5
+    },
+    {
+      "productId": 9,
+      "rating": 5
+    },
+    {
+      "productId": 10,
+      "rating": 5
+    },
+    {
+      "productId": 10,
+      "rating": 3
+    },
+    {
+      "productId": 10,
+      "rating": 5
+    },
+    {
+      "productId": 10,
+      "rating": 5
+    },
+    {
+      "productId": 10,
+      "rating": 4
+    },
+    {
+      "productId": 10,
+      "rating": 4
+    },
+    {
+      "productId": 11,
+      "rating": 5
+    },
+    {
+      "productId": 11,
+      "rating": 5
+    },
+    {
+      "productId": 11,
+      "rating": 5
+    },
+    {
+      "productId": 11,
+      "rating": 5
+    },
+    {
+      "productId": 11,
+      "rating": 3
+    },
+    {
+      "productId": 11,
+      "rating": 3
+    },
+    {
+      "productId": 11,
+      "rating": 4
+    },
+    {
+      "productId": 11,
+      "rating": 5
+    },
+    {
+      "productId": 11,
+      "rating": 5
+    },
+    {
+      "productId": 11,
+      "rating": 5
+    },
+    {
+      "productId": 11,
+      "rating": 3
+    },
+    {
+      "productId": 12,
+      "rating": 5
+    },
+    {
+      "productId": 12,
+      "rating": 5
+    },
+    {
+      "productId": 12,
+      "rating": 4
+    },
+    {
+      "productId": 12,
+      "rating": 5
+    },
+    {
+      "productId": 12,
+      "rating": 5
+    },
+    {
+      "productId": 12,
+      "rating": 5
+    },
+    {
+      "productId": 13,
+      "rating": 4
+    },
+    {
+      "productId": 13,
+      "rating": 5
+    },
+    {
+      "productId": 13,
+      "rating": 5
+    },
+    {
+      "productId": 13,
+      "rating": 5
+    },
+    {
+      "productId": 13,
+      "rating": 4
+    },
+    {
+      "productId": 13,
+      "rating": 3
+    },
+    {
+      "productId": 13,
+      "rating": 5
+    },
+    {
+      "productId": 13,
+      "rating": 4
+    },
+    {
+      "productId": 13,
+      "rating": 4
+    },
+    {
+      "productId": 13,
+      "rating": 5
+    },
+    {
+      "productId": 13,
+      "rating": 3
+    },
+    {
+      "productId": 13,
+      "rating": 5
+    },
+    {
+      "productId": 13,
+      "rating": 3
+    },
+    {
+      "productId": 14,
+      "rating": 4
+    },
+    {
+      "productId": 14,
+      "rating": 4
+    },
+    {
+      "productId": 14,
+      "rating": 5
+    },
+    {
+      "productId": 14,
+      "rating": 4
+    },
+    {
+      "productId": 14,
+      "rating": 5
+    },
+    {
+      "productId": 14,
+      "rating": 5
+    },
+    {
+      "productId": 14,
+      "rating": 5
+    },
+    {
+      "productId": 14,
+      "rating": 3
+    },
+    {
+      "productId": 14,
+      "rating": 4
+    },
+    {
+      "productId": 15,
+      "rating": 5
+    },
+    {
+      "productId": 15,
+      "rating": 5
+    },
+    {
+      "productId": 15,
+      "rating": 4
+    },
+    {
+      "productId": 15,
+      "rating": 4
+    },
+    {
+      "productId": 15,
+      "rating": 5
+    },
+    {
+      "productId": 15,
+      "rating": 5
+    },
+    {
+      "productId": 15,
+      "rating": 4
+    },
+    {
+      "productId": 15,
+      "rating": 5
+    },
+    {
+      "productId": 15,
+      "rating": 5
+    },
+    {
+      "productId": 15,
+      "rating": 4
+    },
+    {
+      "productId": 15,
+      "rating": 5
+    },
+    {
+      "productId": 15,
+      "rating": 5
+    },
+    {
+      "productId": 15,
+      "rating": 4
+    },
+    {
+      "productId": 16,
+      "rating": 3
+    },
+    {
+      "productId": 16,
+      "rating": 4
+    },
+    {
+      "productId": 16,
+      "rating": 4
+    },
+    {
+      "productId": 16,
+      "rating": 4
+    },
+    {
+      "productId": 16,
+      "rating": 5
+    },
+    {
+      "productId": 16,
+      "rating": 4
+    },
+    {
+      "productId": 16,
+      "rating": 3
+    },
+    {
+      "productId": 16,
+      "rating": 5
+    }
+  ]
+}

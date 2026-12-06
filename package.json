@@ -1,0 +1,13 @@
+{
+  "name": "lab-optimasi-performa",
+  "version": "1.0.0",
+  "description": "Lab optimasi performa web untuk tugas Teknologi Sistem Terintegrasi",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node server.js",
+    "test:lighthouse": "bash scripts/lighthouse.sh",
+    "test:k6": "k6 run k6/loadtest.js",
+    "compare": "python3 scripts/compare.py"
+  }
+}
